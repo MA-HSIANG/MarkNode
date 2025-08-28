@@ -1,0 +1,99 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "sqlserver"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id         Int        @id @default(autoincrement())
+  name       String
+  loginName  String
+  password   String
+  enable     Boolean    @default(true)
+  status     Boolean    @default(true)
+  CreateId   Int
+  createTime DateTime   @default(now())
+  updateTime DateTime?
+  updateId   Int?
+  userRole   UserRole[]
+}
+
+model Menu {
+  id         Int       @id @default(autoincrement())
+  name       String
+  title      String?
+  path       String
+  parentId   Int?
+  moduleId   Int?
+  icon       String?
+  enable     Boolean   @default(true)
+  status     Boolean   @default(true)
+  createTime DateTime  @default(now())
+  updateTime DateTime?
+  updateId   Int?
+}
+
+model Module {
+  id             Int              @id @default(autoincrement())
+  linkUrl        String //api連結
+  enable         Boolean          @default(true)
+  status         Boolean          @default(true)
+  createTime     DateTime         @default(now())
+  updateTime     DateTime?
+  updateId       Int?
+  RoleMenuModule RoleMenuModule[]
+}
+
+model Role {
+  id             Int              @id @default(autoincrement())
+  code           String           @unique
+  name           String
+  enable         Boolean          @default(true)
+  status         Boolean          @default(true)
+  createTime     DateTime         @default(now())
+  updateTime     DateTime?
+  updateId       Int?
+  UserRole       UserRole[]
+  RoleMenuModule RoleMenuModule[]
+}
+
+model UserRole {
+  id         Int       @id @default(autoincrement())
+  userId     Int
+  roleId     Int
+  status     Boolean   @default(true)
+  createTime DateTime  @default(now())
+  updateTime DateTime?
+  updateId   Int?
+
+  user User @relation(fields: [userId], references: [id])
+  role Role @relation(fields: [roleId], references: [id])
+
+  @@unique([userId, roleId])
+}
+
+model RoleMenuModule {
+  id         Int       @id @default(autoincrement())
+  menuId     Int
+  roleId     Int
+  moduleId   Int
+  status     Boolean   @default(true)
+  createTime DateTime  @default(now())
+  updateTime DateTime?
+  updateId   Int?
+
+  role   Role   @relation(fields: [roleId], references: [id])
+  module Module @relation(fields: [moduleId], references: [id])
+
+  @@unique([roleId, menuId, moduleId])
+}

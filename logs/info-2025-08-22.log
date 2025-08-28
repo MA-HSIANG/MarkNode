@@ -1,0 +1,24 @@
+[2025-08-22 14:47:52] ERROR:GET /api/v1/permission/getMenu - token驗證失敗或過期
+HttpError: token驗證失敗或過期
+    at authenticateJwt (D:\mark_code\MarkNode\middlewares\authMiddleware.js:24:19)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at next (D:\mark_code\MarkNode\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (D:\mark_code\MarkNode\node_modules\router\lib\route.js:117:3)
+    at handle (D:\mark_code\MarkNode\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at D:\mark_code\MarkNode\node_modules\router\index.js:295:15
+    at processParams (D:\mark_code\MarkNode\node_modules\router\index.js:582:12)
+    at next (D:\mark_code\MarkNode\node_modules\router\index.js:291:5)
+    at Function.handle (D:\mark_code\MarkNode\node_modules\router\index.js:186:3)
+[2025-08-22 14:48:34] ERROR:GET /api/v1/permission/getMenu - token驗證失敗或過期
+HttpError: token驗證失敗或過期
+    at authenticateJwt (D:\mark_code\MarkNode\middlewares\authMiddleware.js:24:19)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at next (D:\mark_code\MarkNode\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (D:\mark_code\MarkNode\node_modules\router\lib\route.js:117:3)
+    at handle (D:\mark_code\MarkNode\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at D:\mark_code\MarkNode\node_modules\router\index.js:295:15
+    at processParams (D:\mark_code\MarkNode\node_modules\router\index.js:582:12)
+    at next (D:\mark_code\MarkNode\node_modules\router\index.js:291:5)
+    at Function.handle (D:\mark_code\MarkNode\node_modules\router\index.js:186:3)

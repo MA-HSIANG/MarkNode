@@ -1,0 +1,81 @@
+[2025-08-22 14:47:52] ERROR:GET /api/v1/permission/getMenu - token驗證失敗或過期
+HttpError: token驗證失敗或過期
+    at authenticateJwt (D:\mark_code\MarkNode\middlewares\authMiddleware.js:24:19)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at next (D:\mark_code\MarkNode\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (D:\mark_code\MarkNode\node_modules\router\lib\route.js:117:3)
+    at handle (D:\mark_code\MarkNode\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at D:\mark_code\MarkNode\node_modules\router\index.js:295:15
+    at processParams (D:\mark_code\MarkNode\node_modules\router\index.js:582:12)
+    at next (D:\mark_code\MarkNode\node_modules\router\index.js:291:5)
+    at Function.handle (D:\mark_code\MarkNode\node_modules\router\index.js:186:3)
+[2025-08-22 14:48:34] ERROR:GET /api/v1/permission/getMenu - token驗證失敗或過期
+HttpError: token驗證失敗或過期
+    at authenticateJwt (D:\mark_code\MarkNode\middlewares\authMiddleware.js:24:19)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at next (D:\mark_code\MarkNode\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (D:\mark_code\MarkNode\node_modules\router\lib\route.js:117:3)
+    at handle (D:\mark_code\MarkNode\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at D:\mark_code\MarkNode\node_modules\router\index.js:295:15
+    at processParams (D:\mark_code\MarkNode\node_modules\router\index.js:582:12)
+    at next (D:\mark_code\MarkNode\node_modules\router\index.js:291:5)
+    at Function.handle (D:\mark_code\MarkNode\node_modules\router\index.js:186:3)
+[2025-08-22 14:58:42] ERROR:GET /api/v1/permission/getMenu - token驗證失敗或過期
+HttpError: token驗證失敗或過期
+    at authenticateJwt (D:\mark_code\MarkNode\middlewares\authMiddleware.js:24:19)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at next (D:\mark_code\MarkNode\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (D:\mark_code\MarkNode\node_modules\router\lib\route.js:117:3)
+    at handle (D:\mark_code\MarkNode\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at D:\mark_code\MarkNode\node_modules\router\index.js:295:15
+    at processParams (D:\mark_code\MarkNode\node_modules\router\index.js:582:12)
+    at next (D:\mark_code\MarkNode\node_modules\router\index.js:291:5)
+    at Function.handle (D:\mark_code\MarkNode\node_modules\router\index.js:186:3)
+[2025-08-22 15:22:04] ERROR:GET /api/v1/permission/permission/1 - jwt expired
+TokenExpiredError: jwt expired
+    at D:\mark_code\MarkNode\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\mark_code\MarkNode\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\mark_code\MarkNode\node_modules\jsonwebtoken\verify.js:101:10)
+    at authenticateJwt (D:\mark_code\MarkNode\middlewares\authMiddleware.js:15:33)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at next (D:\mark_code\MarkNode\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (D:\mark_code\MarkNode\node_modules\router\lib\route.js:117:3)
+    at handle (D:\mark_code\MarkNode\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at D:\mark_code\MarkNode\node_modules\router\index.js:295:15
+[2025-08-22 15:22:45] ERROR:GET /api/v1/permission/permission/1 - 您沒有權限使用!
+HttpError: 您沒有權限使用!
+    at verify (D:\mark_code\MarkNode\middlewares\authMiddleware.js:85:19)
+[2025-08-22 15:25:58] ERROR:POST /api/v1/account/resgist - 註冊失敗
+HttpError: 註冊失敗
+    at resgist (D:\mark_code\MarkNode\controllers\authController.js:31:13)
+[2025-08-22 15:26:04] ERROR:POST /api/v1/account/resgist - 帳號、密碼、姓名不可留空
+HttpError: 帳號、密碼、姓名不可留空
+    at resgist (D:\mark_code\MarkNode\controllers\authController.js:25:13)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at next (D:\mark_code\MarkNode\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (D:\mark_code\MarkNode\node_modules\router\lib\route.js:117:3)
+    at handle (D:\mark_code\MarkNode\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (D:\mark_code\MarkNode\node_modules\router\lib\layer.js:152:17)
+    at D:\mark_code\MarkNode\node_modules\router\index.js:295:15
+    at processParams (D:\mark_code\MarkNode\node_modules\router\index.js:582:12)
+    at next (D:\mark_code\MarkNode\node_modules\router\index.js:291:5)
+    at Function.handle (D:\mark_code\MarkNode\node_modules\router\index.js:186:3)
+[2025-08-22 15:52:05] ERROR:GET /api/v1/permission/permission/2 - 您沒有權限使用!
+HttpError: 您沒有權限使用!
+    at verify (D:\mark_code\MarkNode\middlewares\authMiddleware.js:85:19)
+[2025-08-22 15:52:30] ERROR:POST /api/v1/account/login - Unexpected token 'k', ..."riables":[k[k]]}" is not valid JSON
+SyntaxError: Unexpected token 'k', ..."riables":[k[k]]}" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at parse (D:\mark_code\MarkNode\node_modules\body-parser\lib\types\json.js:77:19)
+    at D:\mark_code\MarkNode\node_modules\body-parser\lib\read.js:123:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (D:\mark_code\MarkNode\node_modules\raw-body\index.js:238:16)
+    at done (D:\mark_code\MarkNode\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (D:\mark_code\MarkNode\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
